@@ -1,0 +1,59 @@
+@DesignPattern.API_HostAddress = http://localhost:5294
+
+GET {{DesignPattern.API_HostAddress}}/api/categories
+Accept: application/json
+
+###
+
+GET {{DesignPattern.API_HostAddress}}/api/products
+Accept: application/json
+
+###
+
+GET {{DesignPattern.API_HostAddress}}/api/products?keyword=Sony
+Accept: application/json
+
+###
+
+GET {{DesignPattern.API_HostAddress}}/api/customers
+Accept: application/json
+
+###
+
+GET {{DesignPattern.API_HostAddress}}/api/orders
+Accept: application/json
+
+###
+
+POST {{DesignPattern.API_HostAddress}}/api/products
+Content-Type: application/json
+
+{
+  "sku": "ACC-STAND-001",
+  "name": "Aluminum Laptop Stand",
+  "description": "De nhom nang laptop cho goc lam viec.",
+  "price": 790000,
+  "stockQuantity": 12,
+  "categoryId": 2
+}
+
+###
+
+POST {{DesignPattern.API_HostAddress}}/api/orders
+Content-Type: application/json
+
+{
+  "customerId": 1,
+  "items": [
+    {
+      "productId": 1,
+      "quantity": 1
+    },
+    {
+      "productId": 3,
+      "quantity": 2
+    }
+  ]
+}
+
+###

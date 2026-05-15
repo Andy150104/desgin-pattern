@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="DesignPattern.API/DesignPattern.API.csproj" />
+  <Project Path="DesignPattern.BLL/DesignPattern.BLL.csproj" />
+  <Project Path="DesignPattern.DAL/DesignPattern.DAL.csproj" />
+</Solution>
